@@ -1,0 +1,13 @@
+{
+  "appId": "dev.ysl150.wall",
+  "appName": "Wall",
+  "webDir": "www",
+  "appendUserAgent": "WallApp",
+  "backgroundColor": "#000000",
+  "server": {
+    "url": "https://preview-wall-example1.yoonsunlee150.workers.dev/",
+    "cleartext": false,
+    "allowNavigation": ["preview-wall-example1.yoonsunlee150.workers.dev", "wall-sync.yoonsunlee150.workers.dev"]
+  },
+  "android": { "backgroundColor": "#000000" }
+}

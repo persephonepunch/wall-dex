@@ -1,0 +1,9 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1024' height='1024'><circle cx='512' cy='512' r='512' fill='#1a1a1a'/><rect x='262' y='262' width='148' height='148' rx='22' fill='#8c8c8c'/>
+<rect x='436' y='262' width='148' height='148' rx='22' fill='#e6e6e6'/>
+<rect x='610' y='262' width='148' height='148' rx='22' fill='#8c8c8c'/>
+<rect x='262' y='436' width='148' height='148' rx='22' fill='#8c8c8c'/>
+<rect x='436' y='436' width='148' height='148' rx='22' fill='#f22468'/>
+<rect x='610' y='436' width='148' height='148' rx='22' fill='#8c8c8c'/>
+<rect x='262' y='610' width='148' height='148' rx='22' fill='#8c8c8c'/>
+<rect x='436' y='610' width='148' height='148' rx='22' fill='#e6e6e6'/>
+<rect x='610' y='610' width='148' height='148' rx='22' fill='#8c8c8c'/></svg>

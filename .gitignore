@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.DS_Store
+# android/ is tracked: it holds the full-screen MainActivity, the DeX manifest entries and the icon.
+# Its own .gitignore drops build output, local.properties and copied web assets.

@@ -1,0 +1,16 @@
+{
+  "name": "wall-android-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Android (and Samsung DeX) wrapper around the preview image wall. Loads the live preview URL; no app logic in the bundle.",
+  "scripts": {
+    "build:android:debug": "cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.0",
+    "@capacitor/core": "^8.6.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.0"
+  }
+}
