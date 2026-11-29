@@ -1,6 +1,6 @@
 # Wall — Android / Samsung DeX app
 
-**See it live: [preview-wall-example1.yoonsunlee150.workers.dev](https://preview-wall-example1.yoonsunlee150.workers.dev/)**
+**See it live: [preview-wall-example1.yoonsunlee150.workers.dev](https://preview-wall-example1.yoonsunlee150.workers.dev/)** · Samsung TV version: [wall-tv](https://github.com/persephonepunch/wall-tv)
 
 Capacitor 8 wrapper around the **preview** image wall (never the live wall).
 The page loads over the network, so wall changes ship by uploading to the preview; no rebuild.
