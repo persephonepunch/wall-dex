@@ -1,7 +1,8 @@
 # Wall — Android / Samsung DeX app
 
-Capacitor 8 wrapper around the **preview** image wall:
-`https://preview-wall-example1.yoonsunlee150.workers.dev/` (never the live wall).
+**See it live: [preview-wall-example1.yoonsunlee150.workers.dev](https://preview-wall-example1.yoonsunlee150.workers.dev/)**
+
+Capacitor 8 wrapper around the **preview** image wall (never the live wall).
 The page loads over the network, so wall changes ship by uploading to the preview; no rebuild.
 
 ## Build and install
